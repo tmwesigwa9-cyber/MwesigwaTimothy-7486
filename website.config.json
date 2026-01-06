@@ -1,1 +1,13 @@
-{"id":"3cj302f0ykx1cb4h1gcugv363z28wamx","name":"My Website","description":"A website built with Runable","url":"https://example.com","ogImage":"/og-image.png","favicon":"/vite.svg","twitter":{"card":"summary_large_image","site":"@runable"},"themeColor":"#000000","previewPort":9717,"previewUrl":"https://9717-iuik4wbt2x5t4adx0ds85.e2b.app"}
+{
+  "id": "3cj302f0ykx1cb4h1gcugv363z28wamx",
+  "name": "www.students.connect/buildup.com",
+  "description": "A website built with Runable",
+  "url": "https://example.com",
+  "ogImage": "https://storage.googleapis.com/runable_files/8RfUzHRo7516V0LvXdLFFYFdC0lGSCoM/temp/f12ff3d2-1781-4156-9de7-e9d243e3f60e?GoogleAccessId=runable-production%40runable-458805.iam.gserviceaccount.com&Expires=1799261718&Signature=RRNff%2Bxcu%2FEu1AMZz2G1PH92te7M4c7TOqb13poscnLa1LBgSowflgaaivM%2FdIHr4E0D2ceMBB6ZsoKEaSUKIgGDYGqMxjlC%2BQzkTlv3yRI8wWfFqzj7328vT3xMdtNwZQE6TCou8N8pxErdWYv8hmKzPx7BDv%2F33IcCiUdOKKpxG6btLerksftxA4E9T5i7Z%2F5APyk%2FApPpPGQMApNk6rLuNSgCUoiZxPj%2Bk%2BbnQgvDm9mU9vLiF%2BVTITZhjSQ%2FVSepqv2SCi%2Bws7Fua4dBoX9Quj2gGWRPXCtA0xCagwZ4vBz4vNjd5EUAFv8sA4dMFgpin446ZZZWDKAiVuaaSg%3D%3D",
+  "favicon": "/vite.svg",
+  "twitter": {
+    "card": "summary_large_image",
+    "site": "@runable"
+  },
+  "themeColor": "#000000"
+}
